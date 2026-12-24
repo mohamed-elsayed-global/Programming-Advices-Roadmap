@@ -17,7 +17,7 @@ It is the third step of one path: **[Course 01](../01%20-%20Programming%20Founda
 
 ---
 
-### The Mindset I Follow
+### 🧠 The Mindset I Follow
 1. **Attend every lesson**, even with background knowledge. It fills gaps and teaches experience, ways of thinking, tools, programming concepts, techniques and advice.
 2. **No source code handouts.** All code is typed and built personally.
 3. **Never ignore or underestimate any practice.**
