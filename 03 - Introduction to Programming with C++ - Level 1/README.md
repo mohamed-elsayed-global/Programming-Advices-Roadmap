@@ -11,6 +11,12 @@ It is the third step of one path: **[Course 01](../01%20-%20Programming%20Founda
 > **Dedicated Execution Statement:**  
 > I commit to learning this course by doing. I write code while watching, practice it myself even when I already understand it, and treat every homework as part of the lesson. I do not rush, skip lessons or underestimate any exercise, and when I get stuck I do not give up. **Continuity is the key.**
 
+---
+
+> **Note:** This folder contains my own answers, summaries and reflections. Course videos, slides and materials belong to [Programming Advices](https://programmingadvices.com/) and are not shared here.
+
+---
+
 ### The Mindset I Follow
 1. **Attend every lesson**, even with background knowledge. It fills gaps and teaches experience, ways of thinking, tools, programming concepts, techniques and advice.
 2. **No source code handouts.** All code is typed and built personally.
