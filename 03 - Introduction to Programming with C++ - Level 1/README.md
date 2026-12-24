@@ -56,7 +56,7 @@ It is the third step of one path: **[Course 01](../01%20-%20Programming%20Founda
 
 ## 🎯 Course Objectives & Conceptual Architecture
 
-**C++ is a tool for expressing correct thinking, not the definition of programming.**
+**- C++ is a tool for expressing correct thinking, not the definition of programming.**
 
 ### Core Concepts Presented
 1. **Variables as memory:** Every variable has a name, a value and an address.
